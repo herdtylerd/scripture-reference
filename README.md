@@ -54,7 +54,7 @@ To change it, edit `config.json`. Example: if you read Alma 32 on 2026-03-15, se
 
 ### Changing the model
 
-The default is `claude-sonnet-5-5`, set as `DEFAULT_MODEL` in `scripts/claude_client.py`. To override without editing code, add a repository **variable** (Settings > Secrets and variables > Actions > Variables) named `CLAUDE_MODEL`. Other optional env vars: `WEB_SEARCH_TOOL_TYPE` (default `web_search_20260318`; use `web_search_20250305` for older models) and `CLAUDE_EFFORT` (default `medium`).
+The default is `claude-sonnet-5-5`, set as `DEFAULT_MODEL` in `scripts/claude_client.py`. To override without editing code, add repository **variables** (Settings > Secrets and variables > Actions > Variables): `CLAUDE_MODEL` (e.g. `claude-haiku-5-5`) and `CLAUDE_EFFORT` (`low`, `medium` or `high`; default `medium`). Manual runs also accept one-off `model` and `effort` inputs, which take priority over the variables. Other optional env vars: `WEB_SEARCH_TOOL_TYPE` (default `web_search_20260318`; use `web_search_20250305` for older models).
 
 ## Local development
 

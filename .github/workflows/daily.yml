@@ -19,7 +19,7 @@ on:
         required: false
         default: ""
       effort:
-        description: "One-off effort override: low, medium, high (blank = medium)"
+        description: "One-off effort override: low, medium, high (blank = CLAUDE_EFFORT variable, else medium)"
         required: false
         default: ""
 
@@ -57,7 +57,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # Optional repository variable; script defaults to claude-sonnet-5-5 when empty.
           CLAUDE_MODEL: ${{ inputs.model || vars.CLAUDE_MODEL }}
-          CLAUDE_EFFORT: ${{ inputs.effort }}
+          CLAUDE_EFFORT: ${{ inputs.effort || vars.CLAUDE_EFFORT }}
           CHAPTER_OVERRIDE: ${{ inputs.chapter }}
         run: python scripts/update.py
 
