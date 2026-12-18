@@ -1,67 +1,59 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "America/Denver",
-  "chapter": "3 Nephi 24",
-  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/24?lang=eng",
-  "generated_at": "2026-12-18T01:43:12Z",
+  "chapter": "3 Nephi 25",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/25?lang=eng",
+  "generated_at": "2026-12-18T14:28:41Z",
   "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "Tithing",
-      "speaker_or_author": "Dallin H. Oaks",
-      "type": "talk",
-      "year": 1994,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1994/04/tithing?lang=eng",
-      "why_relevant": "Explains how the Savior repeated Malachi's tithing promise in 3 Nephi 24 and describes the temporal and spiritual blessings it offers."
-    },
-    {
-      "title": "Tithing: Opening the Windows of Heaven",
-      "speaker_or_author": "Elder Andersen",
-      "type": "talk",
-      "year": 2023,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/22andersen?lang=eng",
-      "why_relevant": "Focuses on the promise of 3 Nephi 24:10 and ties the windows of heaven to honest tithe payment and the Lord's timing."
-    },
-    {
-      "title": "Trusting the Lord Through Tithes and Offerings",
-      "speaker_or_author": "Elder Giuffra",
+      "title": "Keys, Covenants, and Easter",
+      "speaker_or_author": "Elder Cook",
       "type": "talk",
       "year": 2026,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10/24giuffra?lang=eng",
-      "why_relevant": "Shares personal experiences of tithing blessings, linking the windows of heaven in 3 Nephi 24:10 to faithful obedience."
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/04/56cook?lang=eng",
+      "why_relevant": "Connects Elijah's restored sealing keys with 3 Nephi 25:5 and explains why Christ's recitation of Malachi's Elijah prophecy matters for uniting families."
     },
     {
-      "title": "Old Testament Prophets: Malachi",
-      "speaker_or_author": "Church Ensign article",
-      "type": "article",
-      "year": 2014,
-      "url": "https://www.churchofjesuschrist.org/study/ensign/2014/12/old-testament-prophets-malachi?lang=eng",
-      "why_relevant": "Gives background on Malachi, the prophet whose words the Savior quoted in 3 Nephi 24, and the tithing problems he addressed."
-    },
-    {
-      "title": "3 Nephi 24: The Lord's Law of Tithing",
-      "speaker_or_author": "Church Seminary teacher manual",
+      "title": "3 Nephi 25: Temple and Family History Work",
+      "speaker_or_author": "Church Educational System",
       "type": "manual",
       "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2024/42-3-nephi-20-26/423-teacher?lang=eng",
-      "why_relevant": "Offers teaching activities on 3 Nephi 24:7–12 that help learners connect tithing with returning to the Lord."
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/42-3-nephi-20-26/424-student?lang=eng",
+      "why_relevant": "Walks students through the chapter's Malachi imagery and Elijah's sealing role, with questions linking those verses to personal temple and family history work."
     },
     {
       "title": "October 12–18. 3 Nephi 20–26: \"Ye Are the Children of the Covenant\"",
-      "speaker_or_author": "Church Come, Follow Me manual",
+      "speaker_or_author": "Church of Jesus Christ of Latter-day Saints",
       "type": "manual",
       "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-sunday-school-book-of-mormon-2020/40?lang=eng",
-      "why_relevant": "Teaches the refiner's fire imagery of 3 Nephi 24:1–6 and the tithing blessings in verses 7–12, with visual aid suggestions."
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/40?lang=eng",
+      "why_relevant": "Offers personal and family study ideas centered on 3 Nephi 25:5–6 and how to help family members turn their hearts to their ancestors."
     },
     {
       "title": "Chapter 45: 3 Nephi 23–26",
-      "speaker_or_author": "Church Book of Mormon student manual",
+      "speaker_or_author": "Church Educational System",
       "type": "manual",
       "year": 2018,
       "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-student-manual-2018/chapter-45-3-nephi-23-26?lang=eng",
-      "why_relevant": "Provides commentary on the refiner's fire, fuller's soap, and jewels imagery in 3 Nephi 24 with scripture references."
+      "why_relevant": "Provides commentary on the \"neither root nor branch\" phrase in 3 Nephi 25:1 and on Elijah's turning of hearts in verses 5–6, including Joseph Smith's explanations."
+    },
+    {
+      "title": "Lesson 132: 3 Nephi 24–26",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2013,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2013/3-nephi/lesson-132?lang=eng",
+      "why_relevant": "Gives teachers a lesson plan on Elijah's future role, explaining the chapter's symbolic language about the wicked, the faithful, and the calves in the stall."
+    },
+    {
+      "title": "Malachi in the Book of Mormon (3 Nephi 24-25)",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2004,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/appendix/malachi-in-the-book-of-mormon?lang=eng",
+      "why_relevant": "Provides a worksheet that guides readers through 3 Nephi 25:1–6 and compares Christ's version of Malachi's prophecy with the Bible and Joseph Smith—History."
     }
   ]
 }
