@@ -3,57 +3,65 @@
   "timezone": "America/Denver",
   "chapter": "Alma 32",
   "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng",
-  "generated_at": "2026-12-18T01:18:16Z",
+  "generated_at": "2026-12-18T01:19:37Z",
   "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "Chapter 30: Alma 32–35",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Church Educational System)",
-      "type": "manual",
-      "year": 2018,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-student-manual-2018/chapter-30-alma-32-35?lang=eng",
-      "why_relevant": "Commentary on Alma 32 that explains how the seed grows gradually and quotes Church leaders on patience and nourishing faith."
-    },
-    {
-      "title": "July 13–19. Alma 32–35: \"Plant This Word in Your Hearts\"",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "July 13–19. Alma 32–35: “Plant This Word in Your Hearts”",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Come, Follow Me curriculum)",
       "type": "manual",
       "year": 2020,
       "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/28?lang=eng",
-      "why_relevant": "Come, Follow Me lesson centered on planting and nourishing the word in one's heart, with personal and family study prompts for Alma 32:28–43."
+      "why_relevant": "Offers personal and family study ideas for planting and nourishing the word as a seed, using Alma 32:28–43 as its core passage."
     },
     {
-      "title": "Alma 32–35",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Ensign)",
-      "type": "article",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/07/come-follow-me-book-of-mormon-support-articles-and-activities/alma-32-35?lang=eng",
-      "why_relevant": "Support article that frames Alma 32 as an invitation to plant and nourish the word, with linked articles and activities for families."
-    },
-    {
-      "title": "Alma 32: \"Strengthen Your Faith\"",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Book of Mormon Seminary)",
+      "title": "July 22–28: “Plant This Word in Your Hearts.” Alma 32–35",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Come, Follow Me curriculum)",
       "type": "manual",
+      "year": 2023,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/30?lang=eng",
+      "why_relevant": "Explains the experiment on the word and the seed-to-tree imagery, with prompts for studying Alma 32:26–43 at home or at church."
+    },
+    {
+      "title": "Replanting the Seed of Faith",
+      "speaker_or_author": "Not identified in search results",
+      "type": "article",
       "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/30-alma-32-35/301-student?lang=eng",
-      "why_relevant": "Seminary lesson that walks students through the seed analogy in Alma 32, from first planting to nourishing a growing testimony."
+      "url": "https://www.churchofjesuschrist.org/study/liahona/2024/03/04-replanting-the-seed-of-faith?lang=eng",
+      "why_relevant": "Applies Alma 32:21 and the seed metaphor to a modern member who struggled with doubt and then rebuilt faith through study and friendship."
+    },
+    {
+      "title": "The Quest for Spiritual Knowledge",
+      "speaker_or_author": "Boyd K. Packer",
+      "type": "article",
+      "year": 2007,
+      "url": "https://www.churchofjesuschrist.org/study/liahona/2007/01/the-quest-for-spiritual-knowledge?lang=eng",
+      "why_relevant": "Argues that faith comes first and that testimony grows through a trial-like experiment, describing Alma 32 as a message for the humble beginner."
     },
     {
       "title": "Faith—the Choice Is Yours",
-      "speaker_or_author": "Not identified in the search result",
+      "speaker_or_author": "Richard C. Edgley",
       "type": "talk",
       "year": 2010,
-      "url": "https://www.churchofjesuschrist.org/study/liahona/2010/11/saturday-afternoon-session/faith-the-choice-is-yours?lang=eng",
-      "why_relevant": "Liahona talk that applies Alma 32's choices, such as experimenting upon the words and nurturing faith, to different stages of testimony."
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2010/10/faith-the-choice-is-yours?lang=eng",
+      "why_relevant": "Breaks down Alma 32's sequence of choices, such as awakening faculties, experimenting on the words, and nurturing faith with great care."
     },
     {
-      "title": "Faith—The First Step",
-      "speaker_or_author": "Not identified in the search result",
+      "title": "Testimony as a Process",
+      "speaker_or_author": "Not identified in search results",
       "type": "talk",
-      "year": 1975,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1975/04/faith-the-first-step?lang=eng",
-      "why_relevant": "Older general conference talk that uses Alma 32's seed image to explain why faith comes first and must be nourished to bear fruit."
+      "year": 2008,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2008/10/testimony-as-a-process?lang=eng",
+      "why_relevant": "Uses Alma 32's seed experiment to show how a testimony can build gradually through many small experiences rather than one sudden event."
+    },
+    {
+      "title": "Alma 32–35 (Come, Follow Me support articles and activities)",
+      "speaker_or_author": "Not identified in search results",
+      "type": "article",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/07/come-follow-me-book-of-mormon-support-articles-and-activities/alma-32-35?lang=eng",
+      "why_relevant": "Gathers supporting articles and activities on planting and nourishing the word, including an Ensign piece on the context of Alma's seed discourse."
     }
   ]
 }
