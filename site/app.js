@@ -32,7 +32,7 @@
   // Search results sometimes lack a speaker; the model says so in words. Don't show that.
   function byline(it) {
     var s = (it.speaker_or_author || "").trim();
-    return !s || /not (identified|specified|available|listed)|unknown/i.test(s) ? "" : s;
+    return !s || /^(not|no)\b|unknown|n\/a|unnamed/i.test(s) ? "" : s;
   }
 
   var activeFilter = "all";
