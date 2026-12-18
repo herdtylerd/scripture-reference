@@ -1,75 +1,75 @@
 {
   "date": "2026-12-17",
   "timezone": "America/Denver",
-  "chapter": "Alma 32",
-  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng",
-  "generated_at": "2026-12-18T01:20:57Z",
-  "model": "claude-sonnet-5-5",
+  "chapter": "3 Nephi 24",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/24?lang=eng",
+  "generated_at": "2026-12-18T01:25:43Z",
+  "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "July 22–28: “Plant This Word in Your Hearts.” Alma 32–35",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "Trusting the Lord Through Tithes and Offerings",
+      "speaker_or_author": "Elder Patricio M. Giuffra",
+      "type": "talk",
+      "year": 2026,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10/24giuffra?lang=eng",
+      "why_relevant": "Connects the tithing promises in 3 Nephi 24:10 to trust in the Lord, drawing on the widow's mite and personal family experience."
+    },
+    {
+      "title": "Tithing: Opening the Windows of Heaven",
+      "speaker_or_author": "Elder Gary E. Andersen",
+      "type": "talk",
+      "year": 2023,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/22andersen?lang=eng",
+      "why_relevant": "Explains the windows-of-heaven promise from 3 Nephi 24:10 and clarifies that tithing goes to the Church storehouse, not to charities."
+    },
+    {
+      "title": "Old Testament Prophets: Malachi",
+      "speaker_or_author": "Ensign staff article presenting Malachi in first person",
+      "type": "article",
+      "year": 2014,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2014/12/old-testament-prophets-malachi?lang=eng",
+      "why_relevant": "Introduces Malachi's message that 3 Nephi 24 repeats, including the refining imagery and the call to return to the Lord."
+    },
+    {
+      "title": "Tithing",
+      "speaker_or_author": "Elder Dallin H. Oaks",
+      "type": "talk",
+      "year": 1994,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1994/04/tithing?lang=eng",
+      "why_relevant": "Walks through 3 Nephi 24:8–10 and argues that the tithing promise includes both temporal and spiritual blessings."
+    },
+    {
+      "title": "Opening the Windows of Heaven",
+      "speaker_or_author": "President James E. Faust",
+      "type": "talk",
+      "year": 1998,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1998/10/opening-the-windows-of-heaven?lang=eng",
+      "why_relevant": "Reads the windows-of-heaven promise as a reason for members to show faith by paying tithing so they can receive temple blessings."
+    },
+    {
+      "title": "The Lord's Richest Blessings",
+      "speaker_or_author": "Elder Carl B. Pratt",
+      "type": "talk",
+      "year": 2011,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2011/04/the-lords-richest-blessings?lang=eng",
+      "why_relevant": "Uses a family story to show that the tithing blessings in Malachi 3:10 and 3 Nephi 24:10 are not always measured in money."
+    },
+    {
+      "title": "3 Nephi 24: The Lord's Law of Tithing",
+      "speaker_or_author": "Church Book of Mormon Seminary teacher manual",
       "type": "manual",
       "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/30?lang=eng",
-      "why_relevant": "This Come, Follow Me lesson outline is for studying Alma 32–35 at home, and it centers on planting God's word in the heart."
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2024/42-3-nephi-20-26/423-teacher?lang=eng",
+      "why_relevant": "Provides a lesson plan built on 3 Nephi 24:7–12 that helps learners see the blessings promised to those who pay tithing."
     },
     {
-      "title": "July 13–19. Alma 32–35: “Plant This Word in Your Hearts”",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "October 12–18. 3 Nephi 20–26: \"Ye Are the Children of the Covenant\"",
+      "speaker_or_author": "Church Come, Follow Me for Sunday School: Book of Mormon",
       "type": "manual",
       "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/28?lang=eng",
-      "why_relevant": "The 2020 Come, Follow Me guide gives study ideas for individuals and families on Alma's seed analogy and on nurturing faith."
-    },
-    {
-      "title": "Alma 32–35",
-      "speaker_or_author": "Ensign (Come, Follow Me support articles)",
-      "type": "article",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/07/come-follow-me-book-of-mormon-support-articles-and-activities/alma-32-35?lang=eng",
-      "why_relevant": "This supplement offers articles and activities that support the week's study of Alma 32–35 and its teachings on faith."
-    },
-    {
-      "title": "Alma 32: “Strengthen Your Faith”",
-      "speaker_or_author": "Seminary Student Manual",
-      "type": "manual",
-      "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/30-alma-32-35/301-student?lang=eng",
-      "why_relevant": "This seminary lesson goes through Alma 32 and shows how to strengthen faith by nurturing the seed of God's word."
-    },
-    {
-      "title": "Faith—the Choice Is Yours",
-      "speaker_or_author": "General Conference speaker (November 2010)",
-      "type": "talk",
-      "year": 2010,
-      "url": "https://www.churchofjesuschrist.org/study/ensign/2010/11/saturday-afternoon-session/faith-the-choice-is-yours?lang=eng",
-      "why_relevant": "The talk draws on Alma 32:28 and the actions Alma listed, such as awaking, experimenting, desiring and planting, to show that faith is chosen."
-    },
-    {
-      "title": "To Touch a Life with Faith",
-      "speaker_or_author": "General Conference speaker (October 1995)",
-      "type": "talk",
-      "year": 1995,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1995/10/to-touch-a-life-with-faith?lang=eng",
-      "why_relevant": "The talk uses Alma's seed illustration to explain planting God's word in the hearts of those we serve so their faith can grow."
-    },
-    {
-      "title": "Winding Up Our Spiritual Clocks",
-      "speaker_or_author": "General Conference speaker (October 1989)",
-      "type": "talk",
-      "year": 1989,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1989/10/winding-up-our-spiritual-clocks?lang=eng",
-      "why_relevant": "The talk cites Alma's comparison of God's word to a seed, which grows into a tree when we study and apply it."
-    },
-    {
-      "title": "Securing Our Testimonies",
-      "speaker_or_author": "Liahona (November 2004)",
-      "type": "article",
-      "year": 2004,
-      "url": "https://www.churchofjesuschrist.org/study/liahona/2004/11/securing-our-testimonies?lang=eng",
-      "why_relevant": "The article quotes Alma 32's invitation to experiment on the word and exercise a particle of faith as a way to build testimony."
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-sunday-school-book-of-mormon-2020/40?lang=eng",
+      "why_relevant": "Teaches the refiner's fire and fuller's soap imagery from 3 Nephi 24:1–6 and links it to how the Savior purifies His people."
     }
   ]
 }
