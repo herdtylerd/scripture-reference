@@ -3,73 +3,57 @@
   "timezone": "America/Denver",
   "chapter": "3 Nephi 24",
   "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/24?lang=eng",
-  "generated_at": "2026-12-18T01:25:43Z",
+  "generated_at": "2026-12-18T01:26:56Z",
   "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "Trusting the Lord Through Tithes and Offerings",
-      "speaker_or_author": "Elder Patricio M. Giuffra",
-      "type": "talk",
-      "year": 2026,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10/24giuffra?lang=eng",
-      "why_relevant": "Connects the tithing promises in 3 Nephi 24:10 to trust in the Lord, drawing on the widow's mite and personal family experience."
-    },
-    {
       "title": "Tithing: Opening the Windows of Heaven",
-      "speaker_or_author": "Elder Gary E. Andersen",
+      "speaker_or_author": "Neil L. Andersen",
       "type": "talk",
       "year": 2023,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/22andersen?lang=eng",
-      "why_relevant": "Explains the windows-of-heaven promise from 3 Nephi 24:10 and clarifies that tithing goes to the Church storehouse, not to charities."
-    },
-    {
-      "title": "Old Testament Prophets: Malachi",
-      "speaker_or_author": "Ensign staff article presenting Malachi in first person",
-      "type": "article",
-      "year": 2014,
-      "url": "https://www.churchofjesuschrist.org/study/ensign/2014/12/old-testament-prophets-malachi?lang=eng",
-      "why_relevant": "Introduces Malachi's message that 3 Nephi 24 repeats, including the refining imagery and the call to return to the Lord."
-    },
-    {
-      "title": "Tithing",
-      "speaker_or_author": "Elder Dallin H. Oaks",
-      "type": "talk",
-      "year": 1994,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1994/04/tithing?lang=eng",
-      "why_relevant": "Walks through 3 Nephi 24:8–10 and argues that the tithing promise includes both temporal and spiritual blessings."
-    },
-    {
-      "title": "Opening the Windows of Heaven",
-      "speaker_or_author": "President James E. Faust",
-      "type": "talk",
-      "year": 1998,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1998/10/opening-the-windows-of-heaven?lang=eng",
-      "why_relevant": "Reads the windows-of-heaven promise as a reason for members to show faith by paying tithing so they can receive temple blessings."
-    },
-    {
-      "title": "The Lord's Richest Blessings",
-      "speaker_or_author": "Elder Carl B. Pratt",
-      "type": "talk",
-      "year": 2011,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2011/04/the-lords-richest-blessings?lang=eng",
-      "why_relevant": "Uses a family story to show that the tithing blessings in Malachi 3:10 and 3 Nephi 24:10 are not always measured in money."
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/22andersen?lang=ase",
+      "why_relevant": "Connects Malachi's call to bring the full tithe, quoted in 3 Nephi 24, with the promise of blessings from heaven."
     },
     {
       "title": "3 Nephi 24: The Lord's Law of Tithing",
-      "speaker_or_author": "Church Book of Mormon Seminary teacher manual",
+      "speaker_or_author": "Not named in search result",
       "type": "manual",
       "year": 2024,
       "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2024/42-3-nephi-20-26/423-teacher?lang=eng",
-      "why_relevant": "Provides a lesson plan built on 3 Nephi 24:7–12 that helps learners see the blessings promised to those who pay tithing."
+      "why_relevant": "A teacher resource devoted specifically to this chapter's tithing passage, useful for planning a lesson on its main teaching."
     },
     {
-      "title": "October 12–18. 3 Nephi 20–26: \"Ye Are the Children of the Covenant\"",
-      "speaker_or_author": "Church Come, Follow Me for Sunday School: Book of Mormon",
+      "title": "Come, Follow Me: October 14–20, 3 Nephi 20–26, \"Ye Are the Children of the Covenant\"",
+      "speaker_or_author": "Not named in search result",
       "type": "manual",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-sunday-school-book-of-mormon-2020/40?lang=eng",
-      "why_relevant": "Teaches the refiner's fire and fuller's soap imagery from 3 Nephi 24:1–6 and links it to how the Savior purifies His people."
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/42?lang=eng",
+      "why_relevant": "A 2024 Come, Follow Me unit covering 3 Nephi 24 within the wider covenant theme of chapters 20 through 26."
+    },
+    {
+      "title": "Chapter 45: 3 Nephi 23–26",
+      "speaker_or_author": "Not named in search result",
+      "type": "manual",
+      "year": 2018,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-student-manual-2018/chapter-45-3-nephi-23-26?lang=eng",
+      "why_relevant": "A student manual chapter that places 3 Nephi 24 in its surrounding context, helping readers study the Malachi material in sequence."
+    },
+    {
+      "title": "Malachi",
+      "speaker_or_author": "Not named in search result",
+      "type": "article",
+      "year": 2014,
+      "url": "https://www.churchofjesuschrist.org/study/liahona/2014/12/malachi?lang=eng",
+      "why_relevant": "A Liahona article on the book of Malachi, which is the source text the Lord's messenger passages in 3 Nephi 24 are drawn from."
+    },
+    {
+      "title": "Unit 27: Day 2, 3 Nephi 24–26",
+      "speaker_or_author": "Not named in search result",
+      "type": "manual",
+      "year": 2013,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-study-guide-for-home-study-seminary-students-2013/3-nephi/unit-27-day-2-3-nephi-24-26?lang=eng",
+      "why_relevant": "A seminary study unit that walks through 3 Nephi 24 verse by verse, useful for close reading of the chapter's wording."
     }
   ]
 }
