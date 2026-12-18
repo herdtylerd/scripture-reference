@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -26,8 +27,15 @@ MIN_ITEMS = 3
 MAX_ATTEMPTS = 2  # first try + one retry
 
 
+def redact(msg: str) -> str:
+    """Defense in depth: workflow logs of a public repo are public. Never print the key."""
+    msg = re.sub(r"sk-ant-[A-Za-z0-9_\-]+", "[REDACTED]", msg)
+    key = os.environ.get("ANTHROPIC_API_KEY", "")
+    return msg.replace(key, "[REDACTED]") if len(key) >= 8 else msg
+
+
 def log(msg: str) -> None:
-    print(msg, flush=True)
+    print(redact(msg), flush=True)
 
 
 def write_json(path: Path, data: object) -> None:

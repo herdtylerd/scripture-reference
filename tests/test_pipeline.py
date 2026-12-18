@@ -9,6 +9,18 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import update  # noqa: E402
 
 
+class TestRedact(unittest.TestCase):
+    def test_key_never_logged(self):
+        import os
+        os.environ["ANTHROPIC_API_KEY"] = "sk-ant-api03-FAKEKEY1234567890"
+        try:
+            out = update.redact("error with key sk-ant-api03-FAKEKEY1234567890 and sk-ant-other_1")
+        finally:
+            del os.environ["ANTHROPIC_API_KEY"]
+        self.assertNotIn("FAKEKEY", out)
+        self.assertNotIn("sk-ant", out)
+
+
 class TestDryRun(unittest.TestCase):
     def test_dry_run_writes_files_and_drops_bad_items(self):
         with tempfile.TemporaryDirectory() as d:

@@ -17,7 +17,7 @@ The API key lives only in the Actions secret. It is never in the repo or the bro
 ## Setup
 
 1. **Create an API key.** Sign in at https://console.anthropic.com, add credits under Billing, then create a key under API Keys.
-2. **Add the secret.** In your GitHub repo: Settings > Secrets and variables > Actions > New repository secret. Name: `ANTHROPIC_API_KEY`. Value: the key.
+2. **Add the secret.** In your GitHub repo: Settings > Secrets and variables > Actions > **Secrets** tab > New repository secret. Name: `ANTHROPIC_API_KEY`. Value: the key. It must be a *secret*, never a *variable*: variables are stored and shown in plain text and are not masked in logs. If a key was ever saved as a variable, delete the variable and rotate the key in the Console.
 3. **Enable Pages.** Settings > Pages > Build and deployment > Source: **GitHub Actions**.
 4. **Set your anchor** in `config.json` (see below) and commit it.
 5. **Run it once manually.** Actions tab > "Daily update and deploy" > Run workflow. Optionally enter a chapter such as `Alma 32` to override the date logic. When it finishes, the page URL appears on the deploy job.
@@ -27,6 +27,16 @@ Notes:
 
 - The **web search tool may need to be enabled** for your organization in the Claude Console (organization settings / privacy). If calls fail with a permission error, check there.
 - **API usage is billed separately** from any Claude subscription (Pro/Max). It is pay-as-you-go against your Console credits. One run is a handful of searches plus a few thousand tokens, typically a few cents.
+
+## Security
+
+- The key exists only as an Actions secret, passed to a single workflow step. It is never written to a file, committed, or deployed. Only `site/` is published.
+- Logs of a public repo are public. The script redacts anything key-shaped from its output.
+- Jobs run with least privilege: `build` has `contents: write`; `deploy` has `pages: write` and `id-token: write`. The `GITHUB_TOKEN` is kept off disk until the push step.
+- No `pull_request` trigger, so forks cannot reach the secret. Only people with write access can run the workflow manually.
+- The page uses textContent only, accepts only https links, and ships a strict Content-Security-Policy.
+- In the Console, set a monthly spend limit for the key's workspace so a leaked key or runaway job is capped.
+- Actions are pinned to major versions, per the project requirements. For stronger supply-chain protection, pin to commit SHAs and enable Dependabot.
 
 ## Configuration
 

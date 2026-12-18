@@ -15,10 +15,8 @@ on:
         required: false
         default: ""
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+# Least privilege: no permissions by default; each job requests only what it needs.
+permissions: {}
 
 concurrency:
   group: pages
@@ -27,8 +25,14 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # commit data files
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Keep the GITHUB_TOKEN off disk while third-party packages are installed and
+          # the API key is in use; it is supplied only to the push step below.
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
@@ -49,6 +53,8 @@ jobs:
         run: python scripts/update.py
 
       - name: Commit data files (only if changed)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -57,10 +63,8 @@ jobs:
             echo "No data changes to commit."
           else
             git commit -m "Update study links for $(date -u +%F)"
-            git push
+            git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}"
           fi
-
-      - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -69,6 +73,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
