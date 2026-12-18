@@ -9,7 +9,7 @@ DEFAULT_MODEL = "claude-sonnet-5-5"
 # Current web search version with dynamic filtering (Claude 4.6+). Override via
 # WEB_SEARCH_TOOL_TYPE (e.g. "web_search_20250305") for older models.
 DEFAULT_SEARCH_TOOL = "web_search_20260318"
-MAX_SEARCH_USES = 5
+MAX_SEARCH_USES = 4
 MAX_PAUSE_RESUMES = 5
 
 

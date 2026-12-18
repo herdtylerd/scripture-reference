@@ -7,7 +7,7 @@ Unofficial personal study tool. Not affiliated with or endorsed by The Church of
 ## How it works
 
 1. `scripts/update.py` computes today's chapter (in the configured timezone) from `config.json`.
-2. It calls the Claude API with the web search tool restricted to `churchofjesuschrist.org` (max 5 searches).
+2. It calls the Claude API with the web search tool restricted to `churchofjesuschrist.org` (max 4 searches).
 3. It validates the result: every URL must be https on churchofjesuschrist.org **and** appear in the search results the API returned. Anything else is dropped. At least 3 valid items are required; otherwise it retries once, then exits non-zero and leaves the previous `today.json` untouched.
 4. It writes `site/data/today.json`, `site/data/archive/YYYY-MM-DD.json` and `site/data/index.json`.
 5. The workflow commits changed data files, then deploys `site/` with `actions/upload-pages-artifact` and `actions/deploy-pages`.
