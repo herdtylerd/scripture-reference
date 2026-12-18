@@ -3,73 +3,57 @@
   "timezone": "America/Denver",
   "chapter": "Alma 32",
   "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng",
-  "generated_at": "2026-12-18T00:49:31Z",
-  "model": "claude-sonnet-5-5",
+  "generated_at": "2026-12-18T01:02:02Z",
+  "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "Waiting on the Lord",
-      "speaker_or_author": "Jeffrey R. Holland",
-      "type": "talk",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2020/10/57holland?lang=eng",
-      "why_relevant": "It cites Alma 32 to show that spiritual growth, like a seed becoming a tree, takes patience and sustained nurturing over time."
-    },
-    {
-      "title": "Securing Our Testimonies",
-      "speaker_or_author": "Not identified in search results",
-      "type": "talk",
-      "year": 2004,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2004/10/securing-our-testimonies?lang=eng",
-      "why_relevant": "It applies Alma's seed comparison to gaining and strengthening a testimony, drawing on the experiment and the swelling feeling in verse 28."
-    },
-    {
-      "title": "Of Seeds and Soils",
-      "speaker_or_author": "Not identified in search results",
-      "type": "talk",
-      "year": 1999,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1999/10/of-seeds-and-soils?lang=eng",
-      "why_relevant": "It sets the parable of the sower beside Alma 32:28, explaining how a growing seed of faith enlarges the soul and enlightens understanding."
-    },
-    {
-      "title": "Trying the Word of God",
-      "speaker_or_author": "Not identified in search results",
-      "type": "talk",
-      "year": 1995,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1995/04/trying-the-word-of-god?lang=eng",
-      "why_relevant": "It describes Alma's invitation to test the word by planting it in the heart and nourishing it as the tree grows."
-    },
-    {
-      "title": "Replanting the Seed of Faith",
-      "speaker_or_author": "Liahona",
-      "type": "article",
-      "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/liahona/2024/03/04-replanting-the-seed-of-faith?lang=eng",
-      "why_relevant": "It lays out Alma 32 as steps for rebuilding faith, starting with a desire to believe and a particle of faith."
-    },
-    {
-      "title": "Alma 32–35",
-      "speaker_or_author": "Ensign (Come, Follow Me support articles and activities)",
-      "type": "article",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/07/come-follow-me-book-of-mormon-support-articles-and-activities/alma-32-35?lang=eng",
-      "why_relevant": "This collection of articles and activities supports weekly study of Alma 32–35, including the seed of faith."
-    },
-    {
-      "title": "July 22–28: “Plant This Word in Your Hearts.” Alma 32–35",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "July 22–28: \"Plant This Word in Your Hearts.\" Alma 32–35",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Come, Follow Me manual)",
       "type": "manual",
       "year": 2024,
       "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/30?lang=eng",
-      "why_relevant": "This Come, Follow Me lesson centers on the seed representing God's word, with ideas for studying and applying Alma 32 at home."
+      "why_relevant": "Offers home and class activities on planting and nourishing the word, including drawing the seed's growth stages to study Alma 32:28–43."
     },
     {
-      "title": "Alma 32: “Strengthen Your Faith”",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "July 13–19. Alma 32–35: \"Plant This Word in Your Hearts\"",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Come, Follow Me manual)",
       "type": "manual",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/28?lang=eng",
+      "why_relevant": "Gives personal and family study prompts on how to nourish faith in Jesus Christ, tied to Alma 32:41 and the tree image."
+    },
+    {
+      "title": "Alma 32–35 (Come, Follow Me support articles and activities)",
+      "speaker_or_author": "Not named in search results",
+      "type": "article",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/07/come-follow-me-book-of-mormon-support-articles-and-activities/alma-32-35?lang=eng",
+      "why_relevant": "Points to supporting articles and family activities that explain planting and nourishing the word of God in one's heart."
+    },
+    {
+      "title": "Replanting the Seed of Faith",
+      "speaker_or_author": "Not named in search results",
+      "type": "article",
       "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2024/30-alma-32-35/301-teacher?lang=eng",
-      "why_relevant": "This seminary lesson guides learners through Alma 32's teachings on strengthening faith by nurturing the seed of the word."
+      "url": "https://www.churchofjesuschrist.org/study/liahona/2024/03/04-replanting-the-seed-of-faith?lang=eng",
+      "why_relevant": "Connects Alma's seed process to people rebuilding faith after doubt, showing the steps from understanding faith to nourishing a growing tree."
+    },
+    {
+      "title": "Faith—the Choice Is Yours",
+      "speaker_or_author": "Not named in search results",
+      "type": "talk",
+      "year": 2010,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2010/10/faith-the-choice-is-yours?lang=eng",
+      "why_relevant": "Frames Alma 32's verbs such as awake, experiment, and nourish as personal choices that strengthen faith at different stages."
+    },
+    {
+      "title": "To Touch a Life with Faith",
+      "speaker_or_author": "Not named in search results",
+      "type": "talk",
+      "year": 1995,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1995/10/to-touch-a-life-with-faith?lang=eng",
+      "why_relevant": "Explains that hearts must be prepared, like soil, before the word can take root, drawing on Alma 32:28–29."
     }
   ]
 }
