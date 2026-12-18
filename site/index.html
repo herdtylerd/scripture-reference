@@ -6,30 +6,53 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Talks and articles related to today's Book of Mormon chapter. Unofficial personal study tool.">
   <title>Daily Book of Mormon Study Links</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="wrap">
-    <p class="eyebrow" id="date">&nbsp;</p>
-    <h1 id="chapter">Today's chapter</h1>
-    <p id="chapter-link-wrap" hidden><a id="chapter-link" href="#" target="_blank" rel="noopener noreferrer">Read the chapter on churchofjesuschrist.org</a></p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap bar">
+      <svg class="mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+        <path d="M12 6.5C10.3 5.2 8 4.6 4.5 4.6v12.9c3.5 0 5.8.6 7.5 1.9 1.7-1.3 4-1.9 7.5-1.9V4.6c-3.5 0-5.8.6-7.5 1.9ZM12 6.5v12.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <span class="brand">Daily Study Links</span>
+    </div>
   </header>
 
-  <main class="wrap" id="main">
+  <section class="hero" aria-labelledby="chapter">
+    <div class="wrap">
+      <p class="eyebrow" id="date">&nbsp;</p>
+      <h1 id="chapter">Today's chapter</h1>
+      <p class="hero-sub">Talks, articles and lessons related to today's Book of Mormon reading.</p>
+      <p id="chapter-link-wrap" hidden><a class="btn btn-ghost" id="chapter-link" href="#" target="_blank" rel="noopener noreferrer">Read the chapter <span aria-hidden="true">&#8599;</span><span class="visually-hidden">(opens in a new tab)</span></a></p>
+    </div>
+  </section>
+
+  <main class="wrap" id="main" tabindex="-1">
     <div id="notice" role="status" hidden></div>
+
     <section aria-labelledby="items-h">
-      <h2 id="items-h" class="visually-hidden">Talks and articles</h2>
+      <div class="section-head">
+        <h2 id="items-h">Related reading</h2>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter by type" hidden></div>
       <ul id="items" class="cards"></ul>
     </section>
+
     <nav aria-labelledby="prev-h" id="prev" hidden>
       <h2 id="prev-h">Previous days</h2>
       <ul id="prev-list"></ul>
     </nav>
   </main>
 
-  <footer class="wrap">
-    <p>Unofficial personal study tool. Not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints. Links go to the official site.</p>
+  <footer class="footer">
+    <div class="wrap">
+      <p>Unofficial personal study tool. Not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints. Links go to the official site.</p>
+    </div>
   </footer>
   <script src="app.js"></script>
 </body>
