@@ -3,57 +3,65 @@
   "timezone": "America/Denver",
   "chapter": "3 Nephi 24",
   "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/24?lang=eng",
-  "generated_at": "2026-12-18T01:31:14Z",
-  "model": "claude-sonnet-5-5",
+  "generated_at": "2026-12-18T01:43:12Z",
+  "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "The Windows of Heaven",
-      "speaker_or_author": "Henry B. Eyring",
+      "title": "Tithing",
+      "speaker_or_author": "Dallin H. Oaks",
       "type": "talk",
-      "year": 2013,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2013/10/the-windows-of-heaven?lang=eng",
-      "why_relevant": "Teaches the promise tied to faithful tithing in Malachi 3, which 3 Nephi 24 repeats, that heaven's windows will open to those who obey."
-    },
-    {
-      "title": "Opening the Windows of Heaven",
-      "speaker_or_author": "Neil L. Andersen",
-      "type": "talk",
-      "year": 2023,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/22andersen?lang=ase",
-      "why_relevant": "Recent conference message on the blessings of paying tithing, echoing the verses in 3 Nephi 24 about robbing God and receiving his blessings."
+      "year": 1994,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1994/04/tithing?lang=eng",
+      "why_relevant": "Explains how the Savior repeated Malachi's tithing promise in 3 Nephi 24 and describes the temporal and spiritual blessings it offers."
     },
     {
       "title": "Tithing: Opening the Windows of Heaven",
-      "speaker_or_author": "Neil L. Andersen",
-      "type": "article",
+      "speaker_or_author": "Elder Andersen",
+      "type": "talk",
       "year": 2023,
-      "url": "https://www.churchofjesuschrist.org/study/ftsoy/2023/11/09-andersen?lang=eng",
-      "why_relevant": "A youth-oriented article adapted from the conference talk, explaining the promised blessings of tithing found in Malachi 3 and 3 Nephi 24."
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/22andersen?lang=eng",
+      "why_relevant": "Focuses on the promise of 3 Nephi 24:10 and ties the windows of heaven to honest tithe payment and the Lord's timing."
+    },
+    {
+      "title": "Trusting the Lord Through Tithes and Offerings",
+      "speaker_or_author": "Elder Giuffra",
+      "type": "talk",
+      "year": 2026,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10/24giuffra?lang=eng",
+      "why_relevant": "Shares personal experiences of tithing blessings, linking the windows of heaven in 3 Nephi 24:10 to faithful obedience."
+    },
+    {
+      "title": "Old Testament Prophets: Malachi",
+      "speaker_or_author": "Church Ensign article",
+      "type": "article",
+      "year": 2014,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2014/12/old-testament-prophets-malachi?lang=eng",
+      "why_relevant": "Gives background on Malachi, the prophet whose words the Savior quoted in 3 Nephi 24, and the tithing problems he addressed."
+    },
+    {
+      "title": "3 Nephi 24: The Lord's Law of Tithing",
+      "speaker_or_author": "Church Seminary teacher manual",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2024/42-3-nephi-20-26/423-teacher?lang=eng",
+      "why_relevant": "Offers teaching activities on 3 Nephi 24:7–12 that help learners connect tithing with returning to the Lord."
+    },
+    {
+      "title": "October 12–18. 3 Nephi 20–26: \"Ye Are the Children of the Covenant\"",
+      "speaker_or_author": "Church Come, Follow Me manual",
+      "type": "manual",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-sunday-school-book-of-mormon-2020/40?lang=eng",
+      "why_relevant": "Teaches the refiner's fire imagery of 3 Nephi 24:1–6 and the tithing blessings in verses 7–12, with visual aid suggestions."
     },
     {
       "title": "Chapter 45: 3 Nephi 23–26",
-      "speaker_or_author": "Church Educational System",
+      "speaker_or_author": "Church Book of Mormon student manual",
       "type": "manual",
-      "year": 2009,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-student-manual/chapter-45-3-nephi-23-26?lang=eng",
-      "why_relevant": "Gives verse-by-verse commentary on Malachi's prophecies as Jesus quoted them, including the messenger, the refiner's fire, and tithes and offerings."
-    },
-    {
-      "title": "Lesson 132: 3 Nephi 24–26",
-      "speaker_or_author": "Church Educational System",
-      "type": "manual",
-      "year": 2017,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2017/introduction-to-third-nephi-the-book-of-nephi/lesson-132-3-nephi-24-26?lang=eng",
-      "why_relevant": "Seminary lesson plan that walks through chapter 24's themes of preparing for the Lord's coming, returning to him, and paying tithes and offerings."
-    },
-    {
-      "title": "Unit 27: Day 2, 3 Nephi 24–26",
-      "speaker_or_author": "Church Educational System",
-      "type": "manual",
-      "year": 2013,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-study-guide-for-home-study-seminary-students-2013/3-nephi/unit-27-day-2-3-nephi-24-26?lang=eng",
-      "why_relevant": "Home-study guide with study questions and explanations on the Savior's messenger, being refined, and the blessings promised for obeying God's law of tithing."
+      "year": 2018,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-student-manual-2018/chapter-45-3-nephi-23-26?lang=eng",
+      "why_relevant": "Provides commentary on the refiner's fire, fuller's soap, and jewels imagery in 3 Nephi 24 with scripture references."
     }
   ]
 }
