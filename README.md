@@ -86,6 +86,7 @@ tests/                      unit tests
 ## Notes and limits
 
 - The schedule is `17 12 * * *` UTC: 05:17 MST or 06:17 MDT, always after local midnight.
+- Each API attempt logs a `Usage:` line (tokens, web searches, estimated token cost) in the workflow log. Prices live in `scripts/usage.py`; the Console Usage page is the source of truth.
 - The page shows a notice when `today.json` is missing or more than 2 days old.
 - Scheduled workflows are disabled by GitHub after 60 days without repo activity; the daily data commit counts as activity.
 - Web search results are not guaranteed to surface the very best items; validation guarantees only that links are real search results on the official site, not that each item is a perfect fit.

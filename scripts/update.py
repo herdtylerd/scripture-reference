@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from chapters import chapter_for_date, parse_chapter, today_in_tz  # noqa: E402
+from usage import format_usage  # noqa: E402
 from validate import collect_search_urls, extract_json, search_error_codes, validate_items  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,11 +57,11 @@ def rebuild_index(data_dir: Path) -> None:
     write_json(data_dir / "index.json", {"dates": entries})
 
 
-def fetch(chapter: str, dry_run: bool) -> tuple[str, list[dict], str]:
+def fetch(chapter: str, dry_run: bool) -> tuple[str, list[dict], str, dict]:
     if dry_run:
         fx = json.loads(FIXTURE.read_text(encoding="utf-8"))
         text = "".join(b.get("text", "") for b in fx["content"] if b.get("type") == "text")
-        return text, fx["content"], "fixture"
+        return text, fx["content"], "fixture", {}
     from claude_client import call_claude
     return call_claude(chapter)
 
@@ -93,13 +94,15 @@ def main(argv: list[str] | None = None) -> int:
     for attempt in range(1, MAX_ATTEMPTS + 1):
         log(f"Attempt {attempt}/{MAX_ATTEMPTS}{' (dry run)' if args.dry_run else ''}")
         try:
-            text, blocks, model = fetch(str(chapter), args.dry_run)
+            text, blocks, model, usage = fetch(str(chapter), args.dry_run)
         except FatalApiError as e:
             log(f"ERROR: {e}")
             return 1
         except ApiError as e:
             log(f"WARN: API call failed: {e}")
             continue
+        if usage:
+            log(format_usage(usage, model))
         for code in search_error_codes(blocks):
             log(f"WARN: web search tool returned error code: {code}")
         urls = collect_search_urls(blocks)

@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import os
 
+from usage import add_usage
+
 DEFAULT_MODEL = "claude-sonnet-5-5"
 # Current web search version with dynamic filtering (Claude 4.6+). Override via
 # WEB_SEARCH_TOOL_TYPE (e.g. "web_search_20250305") for older models.
@@ -42,8 +44,8 @@ Respond with strict JSON only: no prose, no markdown fences. Schema:
 """
 
 
-def call_claude(chapter: str) -> tuple[str, list[dict], str]:
-    """Return (final_text, content_blocks_as_dicts, model). Raises ApiError/FatalApiError."""
+def call_claude(chapter: str) -> tuple[str, list[dict], str, dict[str, int]]:
+    """Return (final_text, content_blocks_as_dicts, model, usage_totals). Raises ApiError/FatalApiError."""
     import anthropic  # imported lazily so dry runs and tests need no SDK
 
     model = os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
@@ -58,6 +60,7 @@ def call_claude(chapter: str) -> tuple[str, list[dict], str]:
     client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY; SDK retries 429/5xx itself
     messages: list = [{"role": "user", "content": PROMPT.format(chapter=chapter)}]
     all_blocks: list[dict] = []
+    usage: dict[str, int] = {}
     try:
         for _ in range(MAX_PAUSE_RESUMES + 1):
             with client.messages.stream(
@@ -69,6 +72,7 @@ def call_claude(chapter: str) -> tuple[str, list[dict], str]:
             ) as stream:
                 resp = stream.get_final_message()
             all_blocks.extend(b.model_dump() for b in resp.content)
+            add_usage(usage, resp.usage)
             if resp.stop_reason == "pause_turn":
                 # Server-side loop hit its limit: send the response back unchanged to resume.
                 messages.append({"role": "assistant", "content": resp.content})
@@ -78,7 +82,7 @@ def call_claude(chapter: str) -> tuple[str, list[dict], str]:
             if resp.stop_reason == "max_tokens":
                 raise ApiError("response truncated (stop_reason=max_tokens)")
             text = "".join(b.text for b in resp.content if b.type == "text")
-            return text, all_blocks, model
+            return text, all_blocks, model, usage
         raise ApiError(f"turn still paused after {MAX_PAUSE_RESUMES} resumes")
     except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
         raise FatalApiError(
