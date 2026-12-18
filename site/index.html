@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Daily Book of Mormon Study Links</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap">
+    <p class="eyebrow" id="date">&nbsp;</p>
+    <h1 id="chapter">Today's chapter</h1>
+    <p id="chapter-link-wrap" hidden><a id="chapter-link" href="#" target="_blank" rel="noopener noreferrer">Read the chapter on churchofjesuschrist.org</a></p>
+  </header>
+
+  <main class="wrap" id="main">
+    <div id="notice" role="status" hidden></div>
+    <section aria-labelledby="items-h">
+      <h2 id="items-h" class="visually-hidden">Talks and articles</h2>
+      <ul id="items" class="cards"></ul>
+    </section>
+    <nav aria-labelledby="prev-h" id="prev" hidden>
+      <h2 id="prev-h">Previous days</h2>
+      <ul id="prev-list"></ul>
+    </nav>
+  </main>
+
+  <footer class="wrap">
+    <p>Unofficial personal study tool. Not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints. Links go to the official site.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

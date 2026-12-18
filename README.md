@@ -1,0 +1,81 @@
+# Daily Book of Mormon Study Links
+
+A small static site (GitHub Pages) that shows talks and articles from churchofjesuschrist.org related to a daily Book of Mormon chapter. A scheduled GitHub Action does the AI work once a day; the page only displays the result.
+
+Unofficial personal study tool. Not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints. The app links out and does not republish content.
+
+## How it works
+
+1. `scripts/update.py` computes today's chapter (in the configured timezone) from `config.json`.
+2. It calls the Claude API with the web search tool restricted to `churchofjesuschrist.org` (max 5 searches).
+3. It validates the result: every URL must be https on churchofjesuschrist.org **and** appear in the search results the API returned. Anything else is dropped. At least 3 valid items are required; otherwise it retries once, then exits non-zero and leaves the previous `today.json` untouched.
+4. It writes `site/data/today.json`, `site/data/archive/YYYY-MM-DD.json` and `site/data/index.json`.
+5. The workflow commits changed data files, then deploys `site/` with `actions/upload-pages-artifact` and `actions/deploy-pages`.
+
+The API key lives only in the Actions secret. It is never in the repo or the browser.
+
+## Setup
+
+1. **Create an API key.** Sign in at https://console.anthropic.com, add credits under Billing, then create a key under API Keys.
+2. **Add the secret.** In your GitHub repo: Settings > Secrets and variables > Actions > New repository secret. Name: `ANTHROPIC_API_KEY`. Value: the key.
+3. **Enable Pages.** Settings > Pages > Build and deployment > Source: **GitHub Actions**.
+4. **Set your anchor** in `config.json` (see below) and commit it.
+5. **Run it once manually.** Actions tab > "Daily update and deploy" > Run workflow. Optionally enter a chapter such as `Alma 32` to override the date logic. When it finishes, the page URL appears on the deploy job.
+6. After that it runs daily on its own. If you change files under `site/`, run the workflow manually to redeploy (pushes do not trigger it, to avoid paying for an API call on every commit).
+
+Notes:
+
+- The **web search tool may need to be enabled** for your organization in the Claude Console (organization settings / privacy). If calls fail with a permission error, check there.
+- **API usage is billed separately** from any Claude subscription (Pro/Max). It is pay-as-you-go against your Console credits. One run is a handful of searches plus a few thousand tokens, typically a few cents.
+
+## Configuration
+
+`config.json`:
+
+| Key | Meaning |
+|---|---|
+| `anchor_date` | A date (`YYYY-MM-DD`) whose chapter you know. Placeholder: `2026-01-01`. |
+| `anchor_chapter` | The chapter read on `anchor_date`, e.g. `"Alma 32"`. Placeholder: `"1 Nephi 1"`. |
+| `timezone` | IANA zone used to decide what "today" is. Default `America/Denver`. |
+
+The chapter for a date is the anchor chapter advanced by the number of days since `anchor_date`, in order through all 239 chapters, wrapping from Moroni 10 to 1 Nephi 1. Dates before the anchor count backwards.
+
+To change it, edit `config.json`. Example: if you read Alma 32 on 2026-03-15, set `"anchor_date": "2026-03-15"` and `"anchor_chapter": "Alma 32"`.
+
+### Changing the model
+
+The default is `claude-sonnet-5-5`, set as `DEFAULT_MODEL` in `scripts/claude_client.py`. To override without editing code, add a repository **variable** (Settings > Secrets and variables > Actions > Variables) named `CLAUDE_MODEL`. Other optional env vars: `WEB_SEARCH_TOOL_TYPE` (default `web_search_20260318`; use `web_search_20250305` for older models) and `CLAUDE_EFFORT` (default `medium`).
+
+## Local development
+
+Python 3.12+. The tests and dry run use only the standard library; the real run needs `pip install -r requirements.txt`.
+
+```bash
+python -m unittest discover -s tests          # unit tests
+python scripts/update.py --dry-run            # uses scripts/fixtures/sample_response.json, no API call
+python scripts/update.py --chapter "Alma 32"  # real call (needs ANTHROPIC_API_KEY)
+python -m http.server -d site 8000            # view at http://localhost:8000
+```
+
+A dry run writes sample data into `site/data/` (marked `"dry_run": true`, and the page shows a notice). Delete those files before committing, or let the next real run overwrite them. Use `--out-dir` to write elsewhere.
+
+## Layout
+
+```
+config.json                 anchor settings
+scripts/chapters.py         chapter sequence and date math
+scripts/validate.py         URL and model-output validation
+scripts/claude_client.py    Claude API call (web search tool)
+scripts/update.py           entry point (--dry-run, --chapter, --date, --out-dir)
+scripts/fixtures/           offline fixture for --dry-run
+site/                       static page (HTML/CSS/JS, no build step)
+tests/                      unit tests
+.github/workflows/daily.yml schedule + deploy
+```
+
+## Notes and limits
+
+- The schedule is `17 12 * * *` UTC: 05:17 MST or 06:17 MDT, always after local midnight.
+- The page shows a notice when `today.json` is missing or more than 2 days old.
+- Scheduled workflows are disabled by GitHub after 60 days without repo activity; the daily data commit counts as activity.
+- Web search results are not guaranteed to surface the very best items; validation guarantees only that links are real search results on the official site, not that each item is a perfect fit.

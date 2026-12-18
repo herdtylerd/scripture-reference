@@ -1,0 +1,77 @@
+name: Daily update and deploy
+
+on:
+  schedule:
+    # 12:17 UTC = 05:17 MST (winter, UTC-7) or 06:17 MDT (summer, UTC-6).
+    # Cron is UTC-only and ignores DST, so this one fixed time lands in the early
+    # morning in Mountain Time all year, and always after local midnight, so
+    # "today" in America/Denver is already the new day. Off-the-hour minute
+    # avoids GitHub's busiest scheduling moment.
+    - cron: "17 12 * * *"
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: 'Override the date logic, e.g. "Alma 32" (leave blank for today)'
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+
+      - name: Fetch, validate and write study links
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Optional repository variable; script defaults to claude-sonnet-5-5 when empty.
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          CHAPTER_OVERRIDE: ${{ inputs.chapter }}
+        run: python scripts/update.py
+
+      - name: Commit data files (only if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Update study links for $(date -u +%F)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
