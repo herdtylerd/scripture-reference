@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "timezone": "America/Denver",
+  "chapter": "Alma 17",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/17?lang=eng",
+  "generated_at": "2026-12-18T00:46:11Z",
+  "model": "claude-sonnet-5-5",
+  "dry_run": false,
+  "items": [
+    {
+      "title": "July 1–7: “I Will Make an Instrument of Thee.” Alma 17–22",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=eng",
+      "why_relevant": "This Come, Follow Me lesson covers Alma 17–22 and focuses on the sons of Mosiah and Ammon becoming instruments in God's hands."
+    },
+    {
+      "title": "June 22–28. Alma 17–22: “I Will Make an Instrument of Thee”",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/25?lang=eng",
+      "why_relevant": "The 2020 study outline for individuals and families gives activities and questions on Ammon's missionary service and the example set by the sons of Mosiah."
+    },
+    {
+      "title": "Alma 17: “According to the Word and Power of God”",
+      "speaker_or_author": "Seminary Student Manual",
+      "type": "manual",
+      "year": 2022,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/27-alma-17-22/271-student?lang=eng",
+      "why_relevant": "This student lesson goes through Alma 17 directly, including the missionaries' spiritual preparation and Ammon's decision to serve the Lamanites."
+    },
+    {
+      "title": "Be Like Ammon",
+      "speaker_or_author": "Liahona",
+      "type": "article",
+      "year": 2014,
+      "url": "https://www.churchofjesuschrist.org/study/liahona/2014/07/be-like-ammon?lang=eng",
+      "why_relevant": "This article draws practical lessons from Ammon's example of service and missionary work, which begins in Alma 17."
+    },
+    {
+      "title": "Increasing Our Spirituality through Fasting and Prayer",
+      "speaker_or_author": "Ensign",
+      "type": "article",
+      "year": 2001,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2001/06/increasing-our-spirituality-through-fasting-and-prayer?lang=eng",
+      "why_relevant": "It explains how fasting and prayer strengthen spiritual power, a theme from Alma 17:2–3 where the sons of Mosiah prepared this way."
+    },
+    {
+      "title": "Ammon, a Great Servant",
+      "speaker_or_author": "The Friend",
+      "type": "article",
+      "year": 1992,
+      "url": "https://www.churchofjesuschrist.org/study/friend/1992/10/ammon-a-great-servant?lang=eng",
+      "why_relevant": "This children's story retells how Ammon served King Lamoni and defended the king's flocks."
+    },
+    {
+      "title": "Alma 17–19",
+      "speaker_or_author": "Book of Mormon Teacher Resource Manual",
+      "type": "manual",
+      "year": 1993,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/the-book-of-alma/alma-17-19?lang=eng",
+      "why_relevant": "This older manual gives background and commentary on Alma 17–19, covering the missions of the sons of Mosiah and Ammon's work in Lamoni's household."
+    }
+  ]
+}
