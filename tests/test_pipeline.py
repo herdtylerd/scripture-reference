@@ -24,7 +24,9 @@ class TestRedact(unittest.TestCase):
 class TestDryRun(unittest.TestCase):
     def test_dry_run_writes_files_and_drops_bad_items(self):
         with tempfile.TemporaryDirectory() as d:
-            rc = update.main(["--dry-run", "--date", "2026-01-03", "--out-dir", d])
+            cfg = Path(d) / "cfg.json"  # own config, independent of the real anchor settings
+            cfg.write_text('{"anchor_date": "2026-01-01", "anchor_chapter": "1 Nephi 1", "timezone": "America/Denver"}')
+            rc = update.main(["--dry-run", "--date", "2026-01-03", "--config", str(cfg), "--out-dir", d])
             self.assertEqual(rc, 0)
             today = json.loads((Path(d) / "today.json").read_text())
             self.assertEqual(today["date"], "2026-01-03")
