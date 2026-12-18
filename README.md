@@ -36,7 +36,7 @@ Notes:
 - No `pull_request` trigger, so forks cannot reach the secret. Only people with write access can run the workflow manually.
 - The page uses textContent only, accepts only https links, and ships a strict Content-Security-Policy.
 - In the Console, set a monthly spend limit for the key's workspace so a leaked key or runaway job is capped.
-- Actions are pinned to major versions, per the project requirements. For stronger supply-chain protection, pin to commit SHAs and enable Dependabot.
+- Actions are pinned to full commit SHAs (version in a trailing comment). Dependabot (`.github/dependabot.yml`) opens weekly PRs to update them; review each before merging.
 
 ## Configuration
 
