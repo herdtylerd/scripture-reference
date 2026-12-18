@@ -3,65 +3,73 @@
   "timezone": "America/Denver",
   "chapter": "Alma 32",
   "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng",
-  "generated_at": "2026-12-18T01:19:37Z",
-  "model": "claude-haiku-5-5",
+  "generated_at": "2026-12-18T01:20:57Z",
+  "model": "claude-sonnet-5-5",
   "dry_run": false,
   "items": [
     {
+      "title": "July 22–28: “Plant This Word in Your Hearts.” Alma 32–35",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/30?lang=eng",
+      "why_relevant": "This Come, Follow Me lesson outline is for studying Alma 32–35 at home, and it centers on planting God's word in the heart."
+    },
+    {
       "title": "July 13–19. Alma 32–35: “Plant This Word in Your Hearts”",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Come, Follow Me curriculum)",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
       "type": "manual",
       "year": 2020,
       "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/28?lang=eng",
-      "why_relevant": "Offers personal and family study ideas for planting and nourishing the word as a seed, using Alma 32:28–43 as its core passage."
+      "why_relevant": "The 2020 Come, Follow Me guide gives study ideas for individuals and families on Alma's seed analogy and on nurturing faith."
     },
     {
-      "title": "July 22–28: “Plant This Word in Your Hearts.” Alma 32–35",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Come, Follow Me curriculum)",
-      "type": "manual",
-      "year": 2023,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/30?lang=eng",
-      "why_relevant": "Explains the experiment on the word and the seed-to-tree imagery, with prompts for studying Alma 32:26–43 at home or at church."
-    },
-    {
-      "title": "Replanting the Seed of Faith",
-      "speaker_or_author": "Not identified in search results",
-      "type": "article",
-      "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/liahona/2024/03/04-replanting-the-seed-of-faith?lang=eng",
-      "why_relevant": "Applies Alma 32:21 and the seed metaphor to a modern member who struggled with doubt and then rebuilt faith through study and friendship."
-    },
-    {
-      "title": "The Quest for Spiritual Knowledge",
-      "speaker_or_author": "Boyd K. Packer",
-      "type": "article",
-      "year": 2007,
-      "url": "https://www.churchofjesuschrist.org/study/liahona/2007/01/the-quest-for-spiritual-knowledge?lang=eng",
-      "why_relevant": "Argues that faith comes first and that testimony grows through a trial-like experiment, describing Alma 32 as a message for the humble beginner."
-    },
-    {
-      "title": "Faith—the Choice Is Yours",
-      "speaker_or_author": "Richard C. Edgley",
-      "type": "talk",
-      "year": 2010,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2010/10/faith-the-choice-is-yours?lang=eng",
-      "why_relevant": "Breaks down Alma 32's sequence of choices, such as awakening faculties, experimenting on the words, and nurturing faith with great care."
-    },
-    {
-      "title": "Testimony as a Process",
-      "speaker_or_author": "Not identified in search results",
-      "type": "talk",
-      "year": 2008,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2008/10/testimony-as-a-process?lang=eng",
-      "why_relevant": "Uses Alma 32's seed experiment to show how a testimony can build gradually through many small experiences rather than one sudden event."
-    },
-    {
-      "title": "Alma 32–35 (Come, Follow Me support articles and activities)",
-      "speaker_or_author": "Not identified in search results",
+      "title": "Alma 32–35",
+      "speaker_or_author": "Ensign (Come, Follow Me support articles)",
       "type": "article",
       "year": 2020,
       "url": "https://www.churchofjesuschrist.org/study/ensign/2020/07/come-follow-me-book-of-mormon-support-articles-and-activities/alma-32-35?lang=eng",
-      "why_relevant": "Gathers supporting articles and activities on planting and nourishing the word, including an Ensign piece on the context of Alma's seed discourse."
+      "why_relevant": "This supplement offers articles and activities that support the week's study of Alma 32–35 and its teachings on faith."
+    },
+    {
+      "title": "Alma 32: “Strengthen Your Faith”",
+      "speaker_or_author": "Seminary Student Manual",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/30-alma-32-35/301-student?lang=eng",
+      "why_relevant": "This seminary lesson goes through Alma 32 and shows how to strengthen faith by nurturing the seed of God's word."
+    },
+    {
+      "title": "Faith—the Choice Is Yours",
+      "speaker_or_author": "General Conference speaker (November 2010)",
+      "type": "talk",
+      "year": 2010,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2010/11/saturday-afternoon-session/faith-the-choice-is-yours?lang=eng",
+      "why_relevant": "The talk draws on Alma 32:28 and the actions Alma listed, such as awaking, experimenting, desiring and planting, to show that faith is chosen."
+    },
+    {
+      "title": "To Touch a Life with Faith",
+      "speaker_or_author": "General Conference speaker (October 1995)",
+      "type": "talk",
+      "year": 1995,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1995/10/to-touch-a-life-with-faith?lang=eng",
+      "why_relevant": "The talk uses Alma's seed illustration to explain planting God's word in the hearts of those we serve so their faith can grow."
+    },
+    {
+      "title": "Winding Up Our Spiritual Clocks",
+      "speaker_or_author": "General Conference speaker (October 1989)",
+      "type": "talk",
+      "year": 1989,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1989/10/winding-up-our-spiritual-clocks?lang=eng",
+      "why_relevant": "The talk cites Alma's comparison of God's word to a seed, which grows into a tree when we study and apply it."
+    },
+    {
+      "title": "Securing Our Testimonies",
+      "speaker_or_author": "Liahona (November 2004)",
+      "type": "article",
+      "year": 2004,
+      "url": "https://www.churchofjesuschrist.org/study/liahona/2004/11/securing-our-testimonies?lang=eng",
+      "why_relevant": "The article quotes Alma 32's invitation to experiment on the word and exercise a particle of faith as a way to build testimony."
     }
   ]
 }
