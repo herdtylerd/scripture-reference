@@ -1,67 +1,59 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timezone": "America/Denver",
-  "chapter": "3 Nephi 25",
-  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/25?lang=eng",
-  "generated_at": "2026-12-18T17:43:47Z",
+  "chapter": "3 Nephi 26",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/26?lang=eng",
+  "generated_at": "2026-12-19T17:05:04Z",
   "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "Keys, Covenants, and Easter",
-      "speaker_or_author": "Not stated in search result",
-      "type": "talk",
-      "year": 2026,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/04/56cook?lang=eng",
-      "why_relevant": "Connects Christ's recital of Malachi's Elijah prophecy to 3 Nephi 25:5 and explains how the restored sealing keys unite families for eternity."
-    },
-    {
-      "title": "Hosanna and Hallelujah—The Living Jesus Christ: The Heart of Restoration and Easter",
-      "speaker_or_author": "Not stated in search result",
-      "type": "talk",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2020/04/31gong?lang=ase",
-      "why_relevant": "Shows how Elijah's Kirtland appearance fulfilled Malachi's prophecy and why the spirit of Elijah draws people to their ancestors."
-    },
-    {
-      "title": "Elijah the Prophet",
-      "speaker_or_author": "Not stated in search result",
-      "type": "talk",
-      "year": 1971,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1971/10/elijah-the-prophet?lang=eng",
-      "why_relevant": "An older conference address that examines the meaning of Malachi's promise about Elijah, which 3 Nephi 25:5-6 repeats."
-    },
-    {
-      "title": "Prophecy",
-      "speaker_or_author": "Elder LeGrand Richards",
-      "type": "talk",
-      "year": 1974,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/1974/04/prophecy?lang=eng",
-      "why_relevant": "Links Malachi's latter-day messenger and the coming of Elijah to Joseph Smith's role in preparing the way for the Second Coming."
-    },
-    {
-      "title": "3 Nephi 25: Temple and Family History Work",
-      "speaker_or_author": "Church Educational System",
-      "type": "manual",
-      "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/42-3-nephi-20-26/424-student?lang=eng",
-      "why_relevant": "A student manual lesson focused on 3 Nephi 25 that ties Elijah's return to temple and family history work."
-    },
-    {
       "title": "Chapter 45: 3 Nephi 23–26",
-      "speaker_or_author": "Church Educational System",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
       "type": "manual",
-      "year": 2018,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-student-manual-2018/chapter-45-3-nephi-23-26?lang=eng",
-      "why_relevant": "Commentary explaining the phrase about neither root nor branch and the 1836 fulfillment of Elijah's prophecy in verses 1 and 5-6."
+      "year": 2009,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-manual/chapter-45?lang=eng",
+      "why_relevant": "Teaching guidance focuses on how heeding what the Lord has revealed prepares a person for greater revelation, drawn from 3 Nephi 26:7–11."
+    },
+    {
+      "title": "3 Nephi 19–26",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2004,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/third-nephi/3-nephi-19-26?lang=eng",
+      "why_relevant": "Explains the sacred nature of the teachings given at this time and the Nephites' instruction not to share those experiences, as in 3 Nephi 26:13–21."
     },
     {
       "title": "October 12–18. 3 Nephi 20–26: “Ye Are the Children of the Covenant”",
-      "speaker_or_author": "Church Educational System",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
       "type": "manual",
       "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-primary-book-of-mormon-2020/40?lang=eng",
-      "why_relevant": "A Come, Follow Me Primary lesson that helps children find the Elijah prophecy in 3 Nephi 25:5-6 and connect it to their ancestors."
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/40?lang=eng",
+      "why_relevant": "Personal study prompts ask readers what they should search for in the scriptures, using 3 Nephi 26:1–12 as a key passage."
+    },
+    {
+      "title": "October 14–20: “Ye Are the Children of the Covenant.” 3 Nephi 20–26",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2023,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/42?lang=eng",
+      "why_relevant": "Home and family activity connects keeping spiritual records to the counsel in 3 Nephi 26:2 about preserving what the Lord has taught."
+    },
+    {
+      "title": "3 Nephi 20–26",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Ensign support article)",
+      "type": "article",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/10/come-follow-me-book-of-mormon-support-articles-and-activities/3-nephi-20-26?lang=eng",
+      "why_relevant": "Supplementary Come, Follow Me article offering related reading and activities for the chapter's covenant and temple-related themes."
+    },
+    {
+      "title": "Sharing the Restored Gospel",
+      "speaker_or_author": "Not shown in search results",
+      "type": "talk",
+      "year": 2016,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2016/10/sharing-the-restored-gospel?lang=eng",
+      "why_relevant": "A general conference address that quotes 3 Nephi 26:14 about the Savior loosening the children's tongues to encourage gospel sharing."
     }
   ]
 }
