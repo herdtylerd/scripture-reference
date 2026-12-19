@@ -2,12 +2,14 @@ name: Daily update and deploy
 
 on:
   schedule:
-    # 12:17 UTC = 05:17 MST (winter, UTC-7) or 06:17 MDT (summer, UTC-6).
-    # Cron is UTC-only and ignores DST, so this one fixed time lands in the early
-    # morning in Mountain Time all year, and always after local midnight, so
-    # "today" in America/Denver is already the new day. Off-the-hour minute
+    # 07:23 UTC = 00:23 MST (winter, UTC-7) or 01:23 MDT (summer, UTC-6).
+    # Cron is UTC-only and ignores DST, so this one fixed time is always just after
+    # local midnight in America/Denver, when "today" has already rolled over.
+    # It is deliberately early: GitHub often starts scheduled runs hours late, and
+    # the chapter is computed from the Denver date when the run starts, so a late
+    # run is still correct and should land before morning. Off-the-hour minute
     # avoids GitHub's busiest scheduling moment.
-    - cron: "17 12 * * *"
+    - cron: "23 7 * * *"
   workflow_dispatch:
     inputs:
       chapter:
