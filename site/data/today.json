@@ -1,59 +1,67 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "America/Denver",
-  "chapter": "3 Nephi 26",
-  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/26?lang=eng",
-  "generated_at": "2026-12-19T17:05:04Z",
+  "chapter": "3 Nephi 27",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/27?lang=eng",
+  "generated_at": "2026-12-20T13:36:54Z",
   "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "Chapter 45: 3 Nephi 23–26",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
-      "type": "manual",
-      "year": 2009,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-manual/chapter-45?lang=eng",
-      "why_relevant": "Teaching guidance focuses on how heeding what the Lord has revealed prepares a person for greater revelation, drawn from 3 Nephi 26:7–11."
+      "title": "What Manner of Men and Women Ought Ye to Be?",
+      "speaker_or_author": "Not named in search results",
+      "type": "talk",
+      "year": 2011,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2011/04/what-manner-of-men-and-women-ought-ye-to-be?lang=eng",
+      "why_relevant": "Explores the verse 27 question about becoming like the Savior, framing 'being' as the motive behind 'doing.'"
     },
     {
-      "title": "3 Nephi 19–26",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
-      "type": "manual",
-      "year": 2004,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/third-nephi/3-nephi-19-26?lang=eng",
-      "why_relevant": "Explains the sacred nature of the teachings given at this time and the Nephites' instruction not to share those experiences, as in 3 Nephi 26:13–21."
-    },
-    {
-      "title": "October 12–18. 3 Nephi 20–26: “Ye Are the Children of the Covenant”",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
-      "type": "manual",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/40?lang=eng",
-      "why_relevant": "Personal study prompts ask readers what they should search for in the scriptures, using 3 Nephi 26:1–12 as a key passage."
-    },
-    {
-      "title": "October 14–20: “Ye Are the Children of the Covenant.” 3 Nephi 20–26",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
-      "type": "manual",
-      "year": 2023,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/42?lang=eng",
-      "why_relevant": "Home and family activity connects keeping spiritual records to the counsel in 3 Nephi 26:2 about preserving what the Lord has taught."
-    },
-    {
-      "title": "3 Nephi 20–26",
-      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints (Ensign support article)",
-      "type": "article",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/10/come-follow-me-book-of-mormon-support-articles-and-activities/3-nephi-20-26?lang=eng",
-      "why_relevant": "Supplementary Come, Follow Me article offering related reading and activities for the chapter's covenant and temple-related themes."
-    },
-    {
-      "title": "Sharing the Restored Gospel",
-      "speaker_or_author": "Not shown in search results",
+      "title": "The Righteous Judge",
+      "speaker_or_author": "Not named in search results",
       "type": "talk",
       "year": 2016,
-      "url": "https://www.churchofjesuschrist.org/study/general-conference/2016/10/sharing-the-restored-gospel?lang=eng",
-      "why_relevant": "A general conference address that quotes 3 Nephi 26:14 about the Savior loosening the children's tongues to encourage gospel sharing."
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2016/10/the-righteous-judge?lang=eng",
+      "why_relevant": "Connects the chapter's call to be as the Savior with the disciples' role as judges, applying it to church leaders and everyday judgment."
+    },
+    {
+      "title": "The Savior's Visit to America",
+      "speaker_or_author": "Not named in search results",
+      "type": "talk",
+      "year": 1987,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1987/04/the-saviors-visit-to-america?lang=eng",
+      "why_relevant": "Uses the chapter's gospel summary and the 'even as I am' question to urge families to study 3 Nephi and apply it personally."
+    },
+    {
+      "title": "What Manner of Teachers Ought We to Be?",
+      "speaker_or_author": "Not named in search results",
+      "type": "article",
+      "year": 2015,
+      "url": "https://www.churchofjesuschrist.org/study/liahona/2015/01/what-manner-of-teachers-ought-we-to-be?lang=eng",
+      "why_relevant": "Applies the chapter's command to do the works the Savior did, showing how His teaching methods can guide gospel teachers."
+    },
+    {
+      "title": "3 Nephi 27–4 Nephi",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "article",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/2020/10/come-follow-me-book-of-mormon-support-articles-and-activities/3-nephi-27-4-nephi?lang=eng",
+      "why_relevant": "Explains why the Church is named for Christ and points to related Come, Follow Me support resources on the name of the Church."
+    },
+    {
+      "title": "3 Nephi 27, Part 1: \"Built upon My Gospel\"",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2024/43-3-nephi-27-4-nephi/431-teacher?lang=eng",
+      "why_relevant": "Teacher material on the Church's name and the gospel, with activities drawn from verses 4–10 and 13–22."
+    },
+    {
+      "title": "3 Nephi 27, Part 2: Becoming Sanctified through Jesus Christ",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/43-3-nephi-27-4-nephi/432-student?lang=eng",
+      "why_relevant": "Student study material on how repentance, baptism, and the Holy Ghost lead to sanctification, drawing on verses 19 and 20."
     }
   ]
 }
