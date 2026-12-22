@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "timezone": "America/Denver",
+  "chapter": "3 Nephi 29",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/29?lang=eng",
+  "generated_at": "2026-12-22T15:09:55Z",
+  "model": "claude-haiku-5-5",
+  "dry_run": false,
+  "items": [
+    {
+      "title": "October 21–27: “There Could Not Be a Happier People.” 3 Nephi 27–4 Nephi",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/43?lang=eng",
+      "why_relevant": "Offers home and class prompts that ask readers to explain how 3 Nephi 29 shows the Lord is gathering Israel and to consider the latter-day rejections named in verses 4–9."
+    },
+    {
+      "title": "Unit 27: Day 4, 3 Nephi 28–30",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2013,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-study-guide-for-home-study-seminary-students-2013/3-nephi/unit-27-day-4-3-nephi-28-30?lang=eng",
+      "why_relevant": "Walks through 3 Nephi 29:1–3 to identify the Book of Mormon as a sign of the covenant being fulfilled, with marking suggestions and a Nelson quotation."
+    },
+    {
+      "title": "Lesson 135: 3 Nephi 29–30",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2017,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2017/introduction-to-third-nephi-the-book-of-nephi/lesson-135-3-nephi-29-30?lang=eng",
+      "why_relevant": "Teacher guidance that centers the chapter's main idea about the Book of Mormon signaling the gathering of Israel and suggests ways to help students grasp that prophecy."
+    },
+    {
+      "title": "Hear Him",
+      "speaker_or_author": "Russell M. Nelson",
+      "type": "talk",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2020/04/45nelson?lang=eng",
+      "why_relevant": "A general conference talk presenting the Book of Mormon as a latter-day witness of Christ, connecting to the chapter's emphasis on the record coming forth among the Gentiles."
+    },
+    {
+      "title": "The Book of Mormon: Another Testament of Jesus Christ",
+      "speaker_or_author": "Dallin H. Oaks",
+      "type": "article",
+      "year": 1994,
+      "url": "https://www.churchofjesuschrist.org/study/ensign/1994/03/another-testament-of-jesus-christ?lang=eng",
+      "why_relevant": "An Ensign article on why members should study the Book of Mormon, supporting the chapter's message that the record is a sign of the Lord's work in the last days."
+    }
+  ]
+}
