@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "timezone": "America/Denver",
+  "chapter": "3 Nephi 30",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/30?lang=eng",
+  "generated_at": "2026-12-23T15:01:01Z",
+  "model": "claude-haiku-5-5",
+  "dry_run": false,
+  "items": [
+    {
+      "title": "Lesson 135: 3 Nephi 29–30",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2017,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2017/introduction-to-third-nephi-the-book-of-nephi/lesson-135-3-nephi-29-30?lang=eng",
+      "why_relevant": "Offers teaching suggestions for the chapter's invitation to Gentiles, pairing the call to repent with a self-evaluation activity on turning from evil doings."
+    },
+    {
+      "title": "Lesson 135: 3 Nephi 29–30",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2012,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2013-obs/3-nephi/lesson-135?lang=eng",
+      "why_relevant": "An earlier seminary version of the lesson that breaks down the Savior's invitations in verse 2 and the blessings promised to those who accept them."
+    },
+    {
+      "title": "Unit 27: Day 4, 3 Nephi 28–30",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2012,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-study-guide-for-home-study-seminary-students-2013/3-nephi/unit-27-day-4-3-nephi-28-30?lang=eng",
+      "why_relevant": "A home-study lesson that guides readers to mark the Savior's instructions to the Gentiles in verse 2 and to write a principle about coming unto Christ."
+    },
+    {
+      "title": "Chapter 46: 3 Nephi 27–30",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2009,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-student-manual/chapter-46-3-nephi-27-30?lang=eng",
+      "why_relevant": "Commentary on verse 2 that explains Mormon's closing call to come unto Christ, be baptized, and receive the Holy Ghost, tied to the latter-day Gentiles' wickedness."
+    },
+    {
+      "title": "Introduction to Third Nephi: The Book of Nephi",
+      "speaker_or_author": "Church Educational System",
+      "type": "manual",
+      "year": 2017,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2017/introduction-to-third-nephi-the-book-of-nephi?lang=eng",
+      "why_relevant": "Background on who Mormon addressed in 3 Nephi 30 and why, explaining that the chapter speaks to latter-day Gentiles about joining the covenant people."
+    }
+  ]
+}
