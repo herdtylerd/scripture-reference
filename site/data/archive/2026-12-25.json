@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-25",
+  "timezone": "America/Denver",
+  "chapter": "Mormon 1",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/1?lang=eng",
+  "generated_at": "2026-12-25T14:57:38Z",
+  "model": "claude-haiku-5-5",
+  "dry_run": false,
+  "items": [
+    {
+      "title": "Mormon 1–6: \"I Would That I Could Persuade All … to Repent\"",
+      "speaker_or_author": "Come, Follow Me—For Individuals and Families: Book of Mormon 2020",
+      "type": "manual",
+      "year": 2020,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/42?lang=eng",
+      "why_relevant": "Offers personal study prompts that ask readers to contrast Mormon's desires and qualities with those of the wicked people around him in Mormon 1."
+    },
+    {
+      "title": "October 28–November 3: \"I Would That I Could Persuade All … to Repent.\" Mormon 1–6",
+      "speaker_or_author": "Come, Follow Me—For Home and Church: Book of Mormon 2024",
+      "type": "manual",
+      "year": 2024,
+      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/44?lang=eng",
+      "why_relevant": "Focuses on Mormon 1:2–3 and 13–17, asking how Mormon differed from his people and what helped him stay spiritually strong."
+    },
+    {
+      "title": "The Book of Mormon",
+      "speaker_or_author": "Book of Mormon Teacher Resource Manual",
+      "type": "manual",
+      "year": 2004,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/the-book-of-mormon?lang=eng",
+      "why_relevant": "Gives a brief overview of Mormon 1–6, describing Mormon's love for his people and his sorrow over their wickedness."
+    }
+  ]
+}
