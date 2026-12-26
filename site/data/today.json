@@ -1,35 +1,51 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "timezone": "America/Denver",
-  "chapter": "Mormon 1",
-  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/1?lang=eng",
-  "generated_at": "2026-12-25T14:57:38Z",
+  "chapter": "Mormon 2",
+  "chapter_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=eng",
+  "generated_at": "2026-12-26T14:20:49Z",
   "model": "claude-haiku-5-5",
   "dry_run": false,
   "items": [
     {
-      "title": "Mormon 1–6: \"I Would That I Could Persuade All … to Repent\"",
-      "speaker_or_author": "Come, Follow Me—For Individuals and Families: Book of Mormon 2020",
-      "type": "manual",
-      "year": 2020,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-book-of-mormon-2020/42?lang=eng",
-      "why_relevant": "Offers personal study prompts that ask readers to contrast Mormon's desires and qualities with those of the wicked people around him in Mormon 1."
+      "title": "A Thousand Times",
+      "speaker_or_author": "Not identified in search results",
+      "type": "talk",
+      "year": 1990,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/1990/10/a-thousand-times?lang=eng",
+      "why_relevant": "Uses Mormon's leadership of the Nephite armies and his love for a wicked people as an example of faithful endurance in hopeless circumstances."
     },
     {
-      "title": "October 28–November 3: \"I Would That I Could Persuade All … to Repent.\" Mormon 1–6",
-      "speaker_or_author": "Come, Follow Me—For Home and Church: Book of Mormon 2024",
-      "type": "manual",
-      "year": 2024,
-      "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/44?lang=eng",
-      "why_relevant": "Focuses on Mormon 1:2–3 and 13–17, asking how Mormon differed from his people and what helped him stay spiritually strong."
+      "title": "Mormon and His Teachings",
+      "speaker_or_author": "Not identified in search results",
+      "type": "article",
+      "year": 1998,
+      "url": "https://www.churchofjesuschrist.org/study/liahona/1998/02/mormon-and-his-teachings?lang=eng",
+      "why_relevant": "Walks through Mormon 1–2, covering his call to lead the armies, the Lord withholding help from the wicked, and Mormon's later return to command."
     },
     {
-      "title": "The Book of Mormon",
-      "speaker_or_author": "Book of Mormon Teacher Resource Manual",
+      "title": "The Book of Mormon: What Would Your Life Be Like without It?",
+      "speaker_or_author": "President Russell M. Nelson",
+      "type": "talk",
+      "year": 2017,
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng",
+      "why_relevant": "Addresses the false belief that happiness can be found in wickedness, a theme that runs through Mormon's sorrow over his people's conduct."
+    },
+    {
+      "title": "Mormon 1–2",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
       "type": "manual",
-      "year": 2004,
-      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/the-book-of-mormon?lang=eng",
-      "why_relevant": "Gives a brief overview of Mormon 1–6, describing Mormon's love for his people and his sorrow over their wickedness."
+      "year": 2017,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2017/introduction-to-the-book-of-mormon/lesson-137-mormon-1-2?lang=eng",
+      "why_relevant": "Seminary teaching suggestions for Mormon 2:1–15 that explore how Mormon led faithfully while sorrowing over Nephite wickedness."
+    },
+    {
+      "title": "Unit 28: Day 2, Mormon 1–2",
+      "speaker_or_author": "The Church of Jesus Christ of Latter-day Saints",
+      "type": "manual",
+      "year": 2013,
+      "url": "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-study-guide-for-home-study-seminary-students-2013/mormon/unit-28-day-2-mormon-1-2?lang=eng",
+      "why_relevant": "Home study guide that draws a lesson on choosing righteousness in a wicked society from Mormon's appointment to lead the armies."
     }
   ]
 }
