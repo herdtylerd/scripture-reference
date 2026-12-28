@@ -1,4 +1,4 @@
-name: Daily update (DISABLED: scheduling and deployment removed)
+name: Daily update (disabled - scheduling and deployment removed)
 
 on:
   workflow_dispatch:
@@ -20,7 +20,7 @@ on:
 permissions: {}
 
 concurrency:
-  group: pages
+  group: daily-update
   cancel-in-progress: false
 
 jobs:
