@@ -1,15 +1,6 @@
-name: Daily update and deploy
+name: Daily update (DISABLED: scheduling and deployment removed)
 
 on:
-  schedule:
-    # 07:23 UTC = 00:23 MST (winter, UTC-7) or 01:23 MDT (summer, UTC-6).
-    # Cron is UTC-only and ignores DST, so this one fixed time is always just after
-    # local midnight in America/Denver, when "today" has already rolled over.
-    # It is deliberately early: GitHub often starts scheduled runs hours late, and
-    # the chapter is computed from the Denver date when the run starts, so a late
-    # run is still correct and should land before morning. Off-the-hour minute
-    # avoids GitHub's busiest scheduling moment.
-    - cron: "23 7 * * *"
   workflow_dispatch:
     inputs:
       chapter:
@@ -76,20 +67,3 @@ jobs:
             git commit -m "Update study links for $(date -u +%F)"
             git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}"
           fi
-
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
-        with:
-          path: site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5

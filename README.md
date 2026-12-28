@@ -1,5 +1,7 @@
 # Daily Book of Mormon Study Links
 
+> **Taken down.** The schedule and the Pages deploy job were removed from the workflow, the generated data was deleted, and the site was unpublished. The code is kept for reference. Re-enabling needs the cron trigger, the deploy job and the `ANTHROPIC_API_KEY` secret restored (see git history).
+
 A small static site (GitHub Pages) that shows talks and articles from churchofjesuschrist.org related to a daily Book of Mormon chapter. A scheduled GitHub Action does the AI work once a day; the page only displays the result.
 
 Unofficial personal study tool. Not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints. The app links out and does not republish content.
